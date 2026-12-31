@@ -31,7 +31,13 @@ One JSON object per line:
 {"tool": "search", "args": {"q": "weather"}, "input_tokens": 500}
 ```
 
+Optional field: `"error": "timeout"`
 
+## Files
+
+1. `agentlint.py`: the tool
+2. `trace.jsonl`: sample log with problems
+3. `clean.jsonl`: sample log with no problems
 
 ## Future Improvements
 
