@@ -8,7 +8,13 @@
 
 ## Usage
 
+```
+py agentlint.py trace.jsonl
+```
 
+## Example output
+
+```
 WASTE: search was called 3 times with the same input {"q": "weather"}
 FAILED: fetch_page failed with error: timeout
 FAILED: fetch_page failed with error: 404
